@@ -4,7 +4,7 @@
 
 Data scientist studying math and economics, aiming for quantitative roles in finance.
 
-I work in Python: pandas, matplotlib and pytest for data pipelines, scikit-learn for models, and LlamaIndex for LLM apps. I study mathematics and economics at Irvine Valley College (A.S. degrees expected 2027).
+I work in Python: pandas, matplotlib and pytest for data pipelines, scikit-learn for models, and LlamaIndex for LLM apps. I study mathematics and economics at Irvine Valley College (A.S. degrees expected 2027). My certificates are in my [certificate archive](https://rosany-certificates.notion.site).
 
 ## Projects
 
@@ -14,7 +14,20 @@ I work in Python: pandas, matplotlib and pytest for data pipelines, scikit-learn
 
 ## Experience
 
-Freelance data analyst and data scientist on Upwork, June 2023 to July 2025: 10 client projects in analytics dashboards, GA4 migration, web scraping and model deployment. [Project list](https://www.rosystraub.com/projects).
+Freelance data analyst and data scientist on Upwork, June 2023 to July 2025: 10 client projects. Details for each are in the [project database](https://rosy-upwork.notion.site/?v=211c72d6561c81daae01000cdd416b64).
+
+| When | Client | Work |
+|---|---|---|
+| May–Jul 2025 | 921Docs | Migrated analytics from Universal Analytics to GA4 |
+| May 2025 | Sandtex | Reviewed an LLM implementation and delivered an improvement roadmap |
+| Nov 2024 | MyRuck AI | Built a web scraper for an Army benefits library |
+| Sep 2024–Apr 2025 | Meetzy IO | Trained and deployed a custom text-to-speech model |
+| Sep–Nov 2024 | The Idea People | Built a Google activity analytics dashboard |
+| Mar–Jun 2024 | Strata Power Group | Managed a database project |
+| Mar 2024 | Starbird | Troubleshot Google Cloud Python scripts |
+| Feb 2024 | Bittensor | Built and deployed a model to compete on the Bittensor TAO network |
+| Jul 2023 | BetterHelp | Built an executive operations dashboard and Google Workspace automations |
+| Jun–Jul 2023 | Elyxr | Implemented data analytics and KPIs across D2C and B2B channels |
 
 ## Contact
 
