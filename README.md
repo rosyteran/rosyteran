@@ -4,7 +4,8 @@
 
 Data scientist studying math and economics, aiming for quantitative roles in finance.
 
-**Education:** A.S. Mathematics and A.S. Economics, Irvine Valley College (expected 2027). [Certificates](https://rosany-certificates.notion.site)
+**Education:** A.S. Mathematics and A.S. Economics, Irvine Valley College (expected 2027).
+[Certificates](https://rosany-certificates.notion.site)
 
 **Skills**
 - **Data analysis:** Python, SQL, pandas, NumPy, Excel, Jupyter, data cleaning
@@ -19,7 +20,6 @@ Data scientist studying math and economics, aiming for quantitative roles in fin
 
 - **[venezuela-in-data](https://github.com/rosyteran/venezuela-in-data)**: Venezuela's economy in nine charts, from oil to hyperinflation to migration. A tested pipeline pulls from six public sources (IMF, World Bank, FRED, EIA, UNHCR, OVF), and one command rebuilds every table and chart.
 - **[venezuela-data-stories](https://github.com/rosyteran/venezuela-data-stories)**: notebook stories built on that data, with every number cited to a source. [Read them in the browser](https://rosyteran.github.io/venezuela-data-stories/).
-- **[LlamaIndex-Research-Analyst](https://github.com/rosyteran/LlamaIndex-Research-Analyst)** (2024): an LLM app that reads 10-K filings of seven NYSE-listed companies and drafts an equity research report.
 
 ## Experience
 
