@@ -2,7 +2,7 @@
 
 # Rosany Straub
 
-Data scientist studying math and economics, aiming for quantitative roles in finance.
+Data Scientist studying math and economics, aiming for quantitative roles in finance.
 
 **Education:** A.S. Mathematics and A.S. Economics, Irvine Valley College (expected 2027).
 
